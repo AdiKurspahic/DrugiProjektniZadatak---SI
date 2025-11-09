@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: linear-gradient(90deg, #007bff, #0056b3);
+}
+
+.time-display {
+  font-size: 1.2rem;
+}
+
+.time-box {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.time-box h2 {
+  font-size: 2.2rem;
+  color: #007bff;
+  margin-bottom: 5px;
+}
+
+.time-box p {
+  margin: 0;
+  color: #333;
+}
+
+#countdown {
+  display: none;
+}
+
+footer {
+  background-color: #f1f1f1;
+  font-size: 0.9rem;
+}
